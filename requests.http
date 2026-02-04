@@ -1,0 +1,10 @@
+POST http://localhost:8080/api/bookings
+Content-Type: application/json
+
+{
+  "guestName": "Amina",
+  "roomNumber": 101,
+  "checkInDate": "2026-02-10",
+  "checkOutDate": "2026-02-12",
+  "status": "CONFIRMED"
+}
